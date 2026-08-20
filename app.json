@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Barber Manager Pro",
+    "slug": "barber-manager-pro",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#121016"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.maxime.barbermanagerpro"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "b907978f-d67e-4738-9342-7a522350da09"
+      }
+    },
+    "owner": "eykozzz",
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
